@@ -1,6 +1,6 @@
 👋 Hi, I’m @Rutuja8788  
 👀 I’m interested in the IT domain  
-🌱 I’m currently working as an Associate Software Engineer in a software company, focusing on backend development.  
+🌱 I’m currently working as an SDE1 in a software company, focusing on backend development.  
 💞️ I enjoy learning new technologies and improving my skills.  
 📫 You can reach me at [rutujapawase7218@gmail.com].  
 
